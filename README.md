@@ -28,7 +28,7 @@ Você acha que marmoraria é um lugar calmo, de gente séria medindo pedra? Ent�
 
 Este jogo é sobre isso. Você pega a chapa, confere a espessura, corta, dá brilho, fura, cola e manda para a van. Tudo ao mesmo tempo, tudo para ontem.
 
-<!-- PREENCHER: conte aqui, com as suas palavras, de onde veio a ideia do jogo -->
+**De onde veio a ideia?** Eu sou marmorista. Um dia olhei para os jogos de cozinha caótica, aqueles em que todo mundo corre, grita e queima a sopa, e pensei: e se fosse uma marmoraria? Tem pedido na fila, máquina para ajustar, peça que quebra e prazo que não espera. Quis saber até onde dava para levar isso. Deu em 54 fases e uma Patroa.
 
 O careca de barba e óculos que abre o jogo na marretada se chama **Luiz** e é inspirado em mim. A parte da marreta é licença poética. Quase toda.
 
