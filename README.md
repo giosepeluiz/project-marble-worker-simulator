@@ -10,7 +10,7 @@
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-d8480f?style=for-the-badge)](LICENSE)
 ![Plataformas](https://img.shields.io/badge/navegador%20%7C%20Windows%20%7C%20Linux%20%7C%20Android-2a2233?style=for-the-badge)
 
-[O jogo](#-o-que-tem-lá-dentro) · [Download](#️-download) · [Como jogar](#-seu-primeiro-dia-de-trabalho) · [Controles](#️-controles) · [Privacidade](#-privacidade)
+[O jogo](#-o-que-tem-lá-dentro) · [**Jogar no navegador**](https://marble-worker-simulator.vercel.app) · [Download](#️-download) · [Como jogar](#-seu-primeiro-dia-de-trabalho) · [Controles](#️-controles) · [Privacidade](#-privacidade)
 
 <!-- PREENCHER: quando o trailer estiver no YouTube, troque a imagem abaixo por estas duas linhas, com o link do vídeo:
 <a href="LINK-DO-VIDEO"><img src="docs/imagens/trailer.jpg" width="860" alt="Simulador de Marmorista: Luiz, a equipe e a Patroa. Clique para ver o trailer"></a>
@@ -75,7 +75,9 @@ O careca de barba e óculos que abre o jogo na marretada se chama **Luiz** e é 
 
 ## ⬇️ Download
 
-<!-- PREENCHER: depois de publicar na Vercel, adicione aqui o link para jogar no navegador -->
+### 🌐 [Jogar agora no navegador](https://marble-worker-simulator.vercel.app)
+
+Sem baixar nada. Se preferir instalar:
 
 Os arquivos ficam em **[Releases](../../releases/latest)**. É grátis, sem anúncio e sem cadastro.
 
