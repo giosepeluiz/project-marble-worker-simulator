@@ -1,0 +1,3 @@
+// electron-builder: regista o tamanho e o SHA-256 de cada ficheiro, que o instalador confere antes de instalar.
+const fs = require('fs'), path = require('path'), crypto = require('crypto');
+exports.default = async c => { if (c.electronPlatformName !== 'win32') return; const d = c.appOutDir, l = {}; const anda = p => { for (const e of fs.readdirSync(path.join(d, p), { withFileTypes: true })) { const q = p ? p + '/' + e.name : e.name; if (e.isDirectory()) anda(q); else if (q !== 'conteudo.json') { const b = fs.readFileSync(path.join(d, q)); l[q] = { n: b.length, h: crypto.createHash('sha256').update(b).digest('hex') }; } } }; anda(''); fs.writeFileSync(path.join(d, 'conteudo.json'), JSON.stringify(l)); };

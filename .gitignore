@@ -1,0 +1,40 @@
+node_modules/
+dist/
+saida/
+releases/*
+!releases/.gitkeep
+!releases/README.md
+
+# chaves de assinatura: nunca publicar
+*.jks
+*.keystore
+chave.properties
+.env*
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+local.properties
+
+# vídeos ficam fora do repositório
+*.mp4
+*.webm
+*.mov
+
+# ferramentas de IA e notas internas
+.claude/
+CLAUDE.md
+AGENTS.md
+PADROES.md
+padroes/
+referencias/
+prompts/
+docs/identidade.md
+docs/decisoes.md
+docs/seguranca.md
+docs/plano/
+
+.DS_Store
+Thumbs.db
+desktop.ini

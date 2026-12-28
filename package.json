@@ -1,0 +1,21 @@
+{
+  "name": "marble-worker-simulator",
+  "productName": "Simulador de Marmorista",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simulador de Marmorista: um jogo frenético de marmoraria em 3D, para jogar no navegador, Windows, Linux e Android.",
+  "author": "Giosepe Luiz dos Santos",
+  "license": "MIT",
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node tools/build.mjs",
+    "test": "node tools/metas.mjs verificar"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

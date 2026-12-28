@@ -1,0 +1,23 @@
+# Gera só a versão de Mac e anexa-a à release. Windows, Linux e Android são gerados à parte.
+name: Versão de Mac
+on:
+  release: { types: [published] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  mac:
+    runs-on: macos-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 24 }
+      - run: npm ci
+      - run: node tools/build.mjs
+      - run: npx --yes electron-builder@26.18.0 --mac dmg --universal --config desktop/electron-builder.json
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: "false" }
+      - run: cd saida && shasum -a 256 *.dmg > checksums-mac.sha256
+      - if: github.event_name == 'release'
+        run: gh release upload "$TAG" saida/*.dmg saida/checksums-mac.sha256
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ github.event.release.tag_name }}" }

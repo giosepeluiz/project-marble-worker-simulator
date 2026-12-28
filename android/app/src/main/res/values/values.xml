@@ -1,0 +1,7 @@
+<resources>
+  <string name="app_name">Marmorista</string>
+  <style name="Jogo" parent="android:Theme.Material.NoActionBar.Fullscreen">
+    <item name="android:windowBackground">#15131d</item>
+    <item name="android:windowLayoutInDisplayCutoutMode" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="27">shortEdges</item>
+  </style>
+</resources>

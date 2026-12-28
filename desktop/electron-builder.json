@@ -1,0 +1,71 @@
+{
+  "appId": "com.giosepeluiz.marmorista",
+  "productName": "Simulador de Marmorista",
+  "electronVersion": "45.8.2",
+  "copyright": "Copyright (c) 2026 Giosepe Luiz dos Santos",
+  "directories": {
+    "output": "saida"
+  },
+  "files": [
+    "package.json",
+    "desktop/**",
+    "!desktop/electron-builder.json",
+    "dist/**"
+  ],
+  "afterSign": "tools/pacote.cjs",
+  "electronLanguages": [
+    "pt-BR",
+    "pt-PT",
+    "en-US",
+    "es"
+  ],
+  "compression": "normal",
+  "publish": null,
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "dist/img/icone-512.png",
+    "executableName": "Marmorista",
+    "signAndEditExecutable": true
+  },
+  "portable": {
+    "artifactName": "Marmorista-${version}-Windows-Setup.exe",
+    "requestExecutionLevel": "user"
+  },
+  "linux": {
+    "target": [
+      {
+        "target": "AppImage",
+        "arch": [
+          "x64"
+        ]
+      },
+      {
+        "target": "tar.gz",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "dist/img/icone-512.png",
+    "category": "Game",
+    "executableName": "marmorista",
+    "artifactName": "Marmorista-${version}-Linux.${ext}",
+    "synopsis": "Jogo de marmoraria em 3D"
+  },
+  "mac": {
+    "target": [
+      "dmg"
+    ],
+    "icon": "dist/img/icone-512.png",
+    "category": "public.app-category.games",
+    "identity": null,
+    "artifactName": "Marmorista-${version}-Mac.${ext}"
+  }
+}

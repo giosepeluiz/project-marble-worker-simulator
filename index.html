@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Simulador de Marmorista</title>
+<meta name="description" content="Corta, pole, fura e entrega bancadas de pedra antes que o prazo acabe. Um jogo de marmoraria em 3D, frenético e grátis, para jogar no navegador.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulador de Marmorista">
+<meta property="og:description" content="Da chapa à carrinha, antes que o prazo acabe!">
+<meta property="og:image" content="img/capa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15131d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Marmorista">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icone-192.png">
+<link rel="apple-touch-icon" href="img/icone-192.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body data-device="kb">
+<canvas id="c"></canvas>
+<div id="world"></div>
+<div id="hud">
+  <div id="tickets"></div>
+  <div id="side"><div id="time"></div><div id="score"></div><div id="sky"></div><div id="combo"></div></div>
+  <div id="coach"></div>
+  <div id="banner"></div>
+  <div id="event"></div>
+  <div id="count"></div>
+  <div id="hint"></div>
+</div>
+<div id="cnc" class="hidden"></div>
+<div id="touch">
+  <div id="stickZone"></div>
+  <div id="stick"><i></i></div>
+  <div id="btns">
+    <button data-b="toss" class="bt">➶<small></small></button>
+    <button data-b="swap" class="by">🔄<small></small></button>
+    <button data-b="dash" class="bb">💨<small></small></button>
+    <button data-b="action" class="ba">✋<small></small></button>
+  </div>
+  <div id="bar"></div>
+  <button id="tPause">II</button>
+</div>
+<div id="screens"></div>
+<div id="smash"></div>
+<div id="flash"></div>
+<div id="load"><img src="img/icone-192.png" alt=""><i><b></b></i></div>
+<div id="rotate"></div>
+<div id="padbar"></div>
+<div id="toast"></div>
+<button id="full" aria-label="Ecrã inteiro" tabindex="-1">⛶</button>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

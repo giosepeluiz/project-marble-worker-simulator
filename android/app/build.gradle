@@ -1,0 +1,14 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android' }
+def pkg = new groovy.json.JsonSlurper().parse(file("${rootDir}/../package.json"))      // a versão vem só do package.json
+def (ma, mi, co) = pkg.version.tokenize('.')*.toInteger()
+def chave = new Properties(); def fChave = rootProject.file('chave.properties'); if (fChave.exists()) fChave.withInputStream { chave.load(it) }
+android {
+  namespace 'com.giosepeluiz.marmorista'
+  compileSdk 35
+  defaultConfig { applicationId 'com.giosepeluiz.marmorista'; minSdk 26; targetSdk 35; versionCode ma * 10000 + mi * 100 + co; versionName pkg.version }
+  signingConfigs { if (fChave.exists()) release { storeFile file(chave.storeFile); storePassword chave.storePassword; keyAlias chave.keyAlias; keyPassword chave.keyPassword } }
+  buildTypes { release { minifyEnabled false; if (fChave.exists()) signingConfig signingConfigs.release } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  kotlinOptions { jvmTarget = '17' }
+  sourceSets.main.assets.srcDirs = [findProperty('dist') ?: "${rootDir}/../dist"]
+}
